@@ -21,7 +21,6 @@ Positional encoding injects information about token order into a sequence model,
 ## Mixture of Experts
 Mixture of Experts is a neural network architecture that consists of multiple specialized sub-networks (experts) and a gating mechanism that dynamically selects or weights a subset of experts for each input, enabling conditional computation and increased model capacity with reduced computational cost.
 - Sparse MoE
-- Balancing Techniques
 - Auxiliary Loss
 - Load Balancing Loss
 - Capacity Factor
